@@ -172,11 +172,13 @@ module.exports = {
     ["name: 'SN.Corporation',", `name: '${GUILD}',`],
     ["tag: 'SNC',", `tag: '${TAG}',`],
   ],
+  // The connecting animation, its box reading RC (rc/make_loading.py).
   'js/view_models/tutorial/TutorialStatusViewModel.js': [
+    ["imageSrc = '/img/loading.gif',", "imageSrc = '/rc/img/loading.gif',"],
     ["'Computer connecting to SN.C'", `'Computer connecting to ${GUILD}'`],
   ],
   'js/view_models/login/LoggingInViewModel.js': [
-    ['alt="Computer connecting to SN.C"', `alt="Computer connecting to ${GUILD}"`],
+    ['src="/img/loading.gif" alt="Computer connecting to SN.C"', `src="/rc/img/loading.gif" alt="Computer connecting to ${GUILD}"`],
   ],
   'js/view_models/signup/ConnectingToCorp2ViewModel.js': [...navLabel, ...logo],
   'js/view_models/signup/Orientation1ViewModel.js': [
